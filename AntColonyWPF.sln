@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34330.188
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AntColonyWPF", "AntColonyWPF\AntColonyWPF.csproj", "{F8EB85A8-6D40-4229-8B1F-9A2C35FB2F6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AntColony", "AntColony\AntColony.csproj", "{42C75E1A-A1DC-4532-BFF5-2FBF8DB25D06}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AntColonyTets", "AntColonyTets\AntColonyTets.csproj", "{DA021283-3C6C-4F21-AB04-9C3F41860B17}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F8EB85A8-6D40-4229-8B1F-9A2C35FB2F6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F8EB85A8-6D40-4229-8B1F-9A2C35FB2F6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F8EB85A8-6D40-4229-8B1F-9A2C35FB2F6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F8EB85A8-6D40-4229-8B1F-9A2C35FB2F6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{42C75E1A-A1DC-4532-BFF5-2FBF8DB25D06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{42C75E1A-A1DC-4532-BFF5-2FBF8DB25D06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{42C75E1A-A1DC-4532-BFF5-2FBF8DB25D06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{42C75E1A-A1DC-4532-BFF5-2FBF8DB25D06}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA021283-3C6C-4F21-AB04-9C3F41860B17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA021283-3C6C-4F21-AB04-9C3F41860B17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA021283-3C6C-4F21-AB04-9C3F41860B17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA021283-3C6C-4F21-AB04-9C3F41860B17}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A4ABF77A-1AD1-4D13-A5E7-098B462A7ECB}
+	EndGlobalSection
+EndGlobal
